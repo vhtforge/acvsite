@@ -1,4 +1,4 @@
-### Templates
+# Templates
 
 Contains **Adobe Dreamweaver Template (.dwt) files** used to define reusable page layouts and maintain a consistent design across the website.
 

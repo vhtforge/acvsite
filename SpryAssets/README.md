@@ -1,4 +1,4 @@
-##Spry Assets
+## Spry Assets
 
 - Contains JavaScript and CSS files from the Adobe Spry Framework, used to provide interactive elements and dynamic behaviors in the original website, such as menus, accordions, tabbed panels, and form validation.
 
